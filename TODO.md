@@ -1,0 +1,11 @@
+- [x] Update validation in store method to include 'harga', 'jumlah', 'bayar'
+- [x] Assign $penjualan->harga and $penjualan->jumlah from request
+- [x] Calculate total server-side: subtotal = harga * jumlah; potongan = subtotal * (diskon/100); total = subtotal - potongan
+- [x] Assign bayar from request, calculate kembali = bayar - total
+- [x] Set status based on payment logic
+- [x] Fix destroy method path from 'image/' to 'images/'
+
+- [x] Update view create.blade.php to add inputs for harga, jumlah, bayar, diskon
+- [x] Update store method in PenjualanController to implement validation, calculations, and logic
+- [x] Update destroy method in DetailPenjualanController to use 'images/' path
+- [x] Update detailpenjualan/index.blade.php to use url('images')
